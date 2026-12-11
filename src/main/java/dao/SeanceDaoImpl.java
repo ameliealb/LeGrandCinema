@@ -40,7 +40,6 @@ public class SeanceDaoImpl implements SeanceDao {
 
             while (rs.next()) {
                 Film f = new Film(
-
                         rs.getInt("id_film"),
                         rs.getString("titre"),
                         rs.getInt("duree_min"),
@@ -76,7 +75,7 @@ public class SeanceDaoImpl implements SeanceDao {
 
     @Override
     public boolean ajouter(Seance s) {
-        return false;
+        return null;
     }
 
     @Override
